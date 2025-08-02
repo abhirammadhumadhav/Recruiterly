@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619186596528",
+    "project_id": "recruiterly-65f91",
+    "storage_bucket": "recruiterly-65f91.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619186596528:android:a9b632c49857827af52975",
+        "android_client_info": {
+          "package_name": "ai.fenado.demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAttBAinWQ_4vT0Bb5t4-Bm3d6kgIOKdL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
